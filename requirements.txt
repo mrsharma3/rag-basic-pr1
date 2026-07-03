@@ -1,0 +1,17 @@
+ipykernel
+openai
+chromadb
+pdfplumber
+camelot-py[cv]
+tabula-py
+docling
+tqdm
+langchain
+langchain-core
+langchain-ollama
+langchain-text-splitters
+sentence-transformers
+python-dotenv
+pandas
+ollama
+
